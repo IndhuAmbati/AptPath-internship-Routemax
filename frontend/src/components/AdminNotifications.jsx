@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from 'react';
 import axios from 'axios';
-import AdminNavbar from './AdminNavbar'; 
 function AdminNotifications() {
   const [notifications, setNotifications] = useState([]);
 
