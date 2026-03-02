@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
 import axios from "axios";
 import "./AdminDashBoard.css";
 
@@ -85,11 +84,6 @@ const AdminDashboard = () => {
     } catch (error) {
       console.error("Error saving user:", error);
     }
-  };
-
-  const handleLogout = () => {
-    localStorage.removeItem("userEmail");
-    window.location.href = "/";
   };
 
   return (
